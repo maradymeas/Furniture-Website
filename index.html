@@ -1,0 +1,1083 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete Responsive Flower Website Design Tutorial</title>
+
+    <!-- Google Fonts: Playfair Display -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome CDN link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+
+
+    <!-- Custom CSS file link -->
+    <link rel="stylesheet" href="style.css">  
+    <script src="slider.js"></script>
+
+</head>
+<body> -->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete Responsive Flower Website Design Tutorial</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">  
+</head>
+<body>
+
+    <!-- your HTML content goes here -->
+
+    <!-- JavaScript (should be last) -->
+    <script src="slider.js"></script>
+</body>
+</html>
+
+
+
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const cards = document.querySelectorAll(".review-card");
+    const prevBtn = document.querySelector(".prev");
+    const nextBtn = document.querySelector(".next");
+    let index = 0;
+
+    function showCard(i) {
+      cards.forEach((card, idx) => {
+        card.classList.toggle("active", idx === i);
+      });
+    }
+
+    prevBtn.addEventListener("click", () => {
+      index = (index - 1 + cards.length) % cards.length;
+      showCard(index);
+    });
+
+    nextBtn.addEventListener("click", () => {
+      index = (index + 1) % cards.length;
+      showCard(index);
+    });
+
+    // Show the first card by default
+    showCard(index);
+  });
+</script>
+
+
+
+
+
+<!-- Header section starts -->
+
+<header>
+
+    <input type="checkbox" name="" id="toggler">
+    <label for="toggler" class="fas fa-bars"></label>
+
+    <a href="#" class="logo">FurniShine<span>𝜗ৎ</span></a>
+
+    <nav class="navber">
+        <a href="#home">home</a>
+        <a href="#about">about</a>
+        <a href="#products">products</a>
+        <a href="#review">review</a>
+        <a href="#contact">contact</a>
+    </nav>
+
+    <div class="icons">
+        <a href="#" class="fas fa-heart"></a>
+        <a href="#" class="fas fa-shopping-cart"></a>
+        <a href="#" class="fas fa-user"></a>
+    </div>
+
+</header>
+
+<!--  header section ends  -->    
+
+<!--  home section starts  -->    
+
+<section class="home" id="home">
+
+    <div class="content">
+        <h3>FurniShine</h3>
+        <span>Telling your story in your space.</span>
+        <p>The most elegant furnitures in town.</p>
+        <a href="#" class="btn">shop now</a>
+    </div>
+
+</section>
+
+
+
+<!--  home section ends  -->  
+<!--  about section starts  -->    
+
+<section class="about" id="about">
+
+    <h1 class="heading"> <span> about </span> us ⚝ </h1>
+
+    <div class="row">
+        <div class="video-container">
+            <!-- <video src="https://media3.giphy.com/media/2Gf1SyVRuDzWw/giphy.gif" loop autoplay muted></video> -->
+            <img src="https://media3.giphy.com/media/2Gf1SyVRuDzWw/giphy.gif" alt="Animated Flower GIF">
+            <h3>most elegant furnitures in town</h3>
+        </div>
+
+        <div class="content">
+            <h3>why coose us?</h3>
+            <p>We started in 2013 with a simple idea: to bring stylish, high-quality furniture to our community at affordable prices. What began as a small family-run shop has grown into a trusted name for comfort and design.</p>
+            <p>Inspired by tradition and driven by creativity, we opened our doors to help people turn their houses into homes—with pieces that tell a story.</p>
+            <a href="#" class="btn">Learn more</a>
+        </div>
+
+    </div>
+
+</section>
+
+<!--  about section ends  -->    
+
+<!--  icons section starts  -->  
+
+<section class="icons-container">
+
+    <div class="icons">
+        <img src="images/delivery-man.png" alt="">
+        <div class="info">
+            <h3>free delivery</h3>
+            <span>on all orders</span>
+        </div>
+    </div>
+    <div class="icons">
+        <img src="images/salary.png" alt="">
+        <div class="info">
+            <h3>10 days returns</h3>
+            <span>moneyback guarantee</span>
+        </div>
+    </div>
+    <div class="icons">
+        <img src="images/surprise.png" alt="">
+        <div class="info">
+            <h3>offer & gifts</h3>
+            <span>on all orders</span>
+        </div>
+    </div>
+    <div class="icons">
+        <img src="images/cashless-payment.png" alt="">
+        <div class="info">
+            <h3>secure payments</h3>
+            <span>protected by paypal</span>
+        </div>
+    </div>
+
+
+</section>
+
+<!--  icons section ends  -->  
+
+<!--  products section starts  -->  
+
+<section class="products" id="products">
+
+    <h1 class="heading"> latest <span>products</span> </h1>
+
+    <!-- Sofa Category -->
+    <h2 class="category-heading">꧁ Sofa ꧂</h2>
+    <div class="box-container">
+        <<div class="box">
+            <!-- <span class="discount">-10%</span> -->
+            <div class="image">
+                <img src="images/furniture1.webp" alt="">
+                <div class="icons">
+                    <a href="#" class="fas fa-heart"></a>
+                    <a href="#" class="cart-btn">add to cart</a>
+                    <a href="#" class="fas fa-shopping-cart"></a>
+                </div>
+            </div>
+            <div class="content">
+                <h3>Sofa</h3>
+                <div class="price"> $15 </div>
+            </div>
+        </div>
+
+        <div class="box">
+            <!-- <span class="discount">-15%</span> -->
+            <div class="image">
+                <img src="images/furniture2.jpg" alt="">
+                <div class="icons">
+                    <a href="#" class="fas fa-heart"></a>
+                    <a href="#" class="cart-btn">add to cart</a>
+                    <a href="#" class="fas fa-shopping-cart"></a>
+                </div>
+            </div>
+            <div class="content">
+                <h3>Sofa</h3>
+                <div class="price"> $13 </div>
+            </div>
+        </div>
+        
+        <div class="box">
+            <!-- <span class="discount">-5%</span> -->
+            <div class="image">
+                <img src="images/furniture3.webp" alt="">
+                <div class="icons">
+                    <a href="#" class="fas fa-heart"></a>
+                    <a href="#" class="cart-btn">add to cart</a>
+                    <a href="#" class="fas fa-shopping-cart"></a>
+                </div>
+            </div>
+            <div class="content">
+                <h3>Sofa</h3>
+                <div class="price"> $15 </div>
+            </div>
+        </div>
+
+        <div class="box">
+            <!-- <span class="discount">-20%</span> -->
+            <div class="image">
+                <img src="images/furniture4.webp" alt="">
+                <div class="icons">
+                    <a href="#" class="fas fa-heart"></a>
+                    <a href="#" class="cart-btn">add to cart</a>
+                    <a href="#" class="fas fa-shopping-cart"></a>
+                </div>
+            </div>
+            <div class="content">
+                <h3>Sofa</h3>
+                <div class="price"> $18 </div>
+            </div>
+        </div>
+
+        <div class="box">
+            <!-- <span class="discount">-17%</span> -->
+            <div class="image">
+                <img src="images/furniture5.jpg" alt="">
+                <div class="icons">
+                    <a href="#" class="fas fa-heart"></a>
+                    <a href="#" class="cart-btn">add to cart</a>
+                    <a href="#" class="fas fa-shopping-cart"></a>
+                </div>
+            </div>
+            <div class="content">
+                <h3>Sofa</h3>
+                <div class="price"> $20 </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Chair Category -->
+    <h2 class="category-heading">꧁ Chair ꧂</h2>
+    <div class="box-container">
+        <div class="box">
+            <!-- <span class="discount">-3%</span> -->
+            <div class="image">
+                <img src="images/chair1.webp" alt="">
+                <div class="icons">
+                    <a href="#" class="fas fa-heart"></a>
+                    <a href="#" class="cart-btn">add to cart</a>
+                    <a href="#" class="fas fa-shopping-cart"></a>
+                </div>
+            </div>
+            <div class="content">
+                <h3>Chair</h3>
+                <div class="price"> $10 </div>
+            </div>
+        </div>
+
+        <div class="box">
+            <!-- <span class="discount">-18%</span> -->
+            <div class="image">
+                <img src="images/chair2.webp" alt="">
+                <div class="icons">
+                    <a href="#" class="fas fa-heart"></a>
+                    <a href="#" class="cart-btn">add to cart</a>
+                    <a href="#" class="fas fa-shopping-cart"></a>
+                </div>
+            </div>
+            <div class="content">
+                <h3>Chair</h3>
+                <div class="price"> $11 </div>
+            </div>
+        </div>
+
+        <div class="box">
+            <!-- <span class="discount">-5%</span> -->
+            <div class="image">
+                <img src="images/gaming chair1.webp" alt="">
+                <div class="icons">
+                    <a href="#" class="fas fa-heart"></a>
+                    <a href="#" class="cart-btn">add to cart</a>
+                    <a href="#" class="fas fa-shopping-cart"></a>
+                </div>
+            </div>
+            <div class="content">
+                <h3>Gaming Chair</h3>
+                <div class="price"> $35 </div>
+            </div>
+        </div>
+
+        <div class="box">
+            <!-- <span class="discount">-9%</span> -->
+            <div class="image">
+                <img src="images/gaming chair2.webp" alt="">
+                <div class="icons">
+                    <a href="#" class="fas fa-heart"></a>
+                    <a href="#" class="cart-btn">add to cart</a>
+                    <a href="#" class="fas fa-shopping-cart"></a>
+                </div>
+            </div>
+            <div class="content">
+                <h3>Gaming Chair</h3>
+                <div class="price"> $36 </div>
+            </div>
+        </div>
+
+        <div class="box">
+            <!-- <span class="discount">-9%</span> -->
+            <div class="image">
+                <img src="images/gaming chair3.webp" alt="">
+                <div class="icons">
+                    <a href="#" class="fas fa-heart"></a>
+                    <a href="#" class="cart-btn">add to cart</a>
+                    <a href="#" class="fas fa-shopping-cart"></a>
+                </div>
+            </div>
+            <div class="content">
+                <h3>Gaming Chair</h3>
+                <div class="price"> $36 </div>
+            </div>
+        </div>
+
+        <div class="box">
+            <!-- <span class="discount">-9%</span> -->
+            <div class="image">
+                <img src="images/gaming chair4.webp" alt="">
+                <div class="icons">
+                    <a href="#" class="fas fa-heart"></a>
+                    <a href="#" class="cart-btn">add to cart</a>
+                    <a href="#" class="fas fa-shopping-cart"></a>
+                </div>
+            </div>
+            <div class="content">
+                <h3>Gaming Chair</h3>
+                <div class="price"> $45 </div>
+            </div>
+        </div>
+
+        <div class="box">
+            <!-- <span class="discount">-9%</span> -->
+            <div class="image">
+                <img src="images/bench1.webp" alt="">
+                <div class="icons">
+                    <a href="#" class="fas fa-heart"></a>
+                    <a href="#" class="cart-btn">add to cart</a>
+                    <a href="#" class="fas fa-shopping-cart"></a>
+                </div>
+            </div>
+            <div class="content">
+                <h3>Bench</h3>
+                <div class="price"> $12 </div>
+            </div>
+        </div>
+
+        <div class="box">
+            <!-- <span class="discount">-9%</span> -->
+            <div class="image">
+                <img src="images/bench2.webp" alt="">
+                <div class="icons">
+                    <a href="#" class="fas fa-heart"></a>
+                    <a href="#" class="cart-btn">add to cart</a>
+                    <a href="#" class="fas fa-shopping-cart"></a>
+                </div>
+            </div>
+            <div class="content">
+                <h3>Bench</h3>
+                <div class="price"> $10 </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bed Category -->
+    <h2 class="category-heading">꧁ Bed ꧂</h2>
+    <div class="box-container">
+        <div class="box">
+            <!-- <span class="discount">-9%</span> -->
+            <div class="image">
+                <img src="images/bed1.jpg" alt="">
+                <div class="icons">
+                    <a href="#" class="fas fa-heart"></a>
+                    <a href="#" class="cart-btn">add to cart</a>
+                    <a href="#" class="fas fa-shopping-cart"></a>
+                </div>
+            </div>
+            <div class="content">
+                <h3>Bed</h3>
+                <div class="price"> $20 </div>
+            </div>
+        </div>
+
+        <div class="box">
+            <!-- <span class="discount">-9%</span> -->
+            <div class="image">
+                <img src="images/bed2.jpeg" alt="">
+                <div class="icons">
+                    <a href="#" class="fas fa-heart"></a>
+                    <a href="#" class="cart-btn">add to cart</a>
+                    <a href="#" class="fas fa-shopping-cart"></a>
+                </div>
+            </div>
+            <div class="content">
+                <h3>Bed</h3>
+                <div class="price"> $45 </div>
+            </div>
+        </div>
+
+        <div class="box">
+            <!-- <span class="discount">-9%</span> -->
+            <div class="image">
+                <img src="images/bed3.jpg" alt="">
+                <div class="icons">
+                    <a href="#" class="fas fa-heart"></a>
+                    <a href="#" class="cart-btn">add to cart</a>
+                    <a href="#" class="fas fa-shopping-cart"></a>
+                </div>
+            </div>
+            <div class="content">
+                <h3>Bed</h3>
+                <div class="price"> $50 </div>
+            </div>
+        </div>
+
+        <div class="box">
+            <!-- <span class="discount">-9%</span> -->
+            <div class="image">
+                <img src="images/bed4.webp" alt="">
+                <div class="icons">
+                    <a href="#" class="fas fa-heart"></a>
+                    <a href="#" class="cart-btn">add to cart</a>
+                    <a href="#" class="fas fa-shopping-cart"></a>
+                </div>
+            </div>
+            <div class="content">
+                <h3>Bed</h3>
+                <div class="price"> $30 </div>
+            </div>
+        </div>
+
+        <div class="box">
+            <!-- <span class="discount">-9%</span> -->
+            <div class="image">
+                <img src="images/bed5.webp" alt="">
+                <div class="icons">
+                    <a href="#" class="fas fa-heart"></a>
+                    <a href="#" class="cart-btn">add to cart</a>
+                    <a href="#" class="fas fa-shopping-cart"></a>
+                </div>
+            </div>
+            <div class="content">
+                <h3>Bed</h3>
+                <div class="price"> $46</div>
+            </div>
+        </div>
+
+        <div class="box">
+            <!-- <span class="discount">-9%</span> -->
+            <div class="image">
+                <img src="images/bed6.avif" alt="">
+                <div class="icons">
+                    <a href="#" class="fas fa-heart"></a>
+                    <a href="#" class="cart-btn">add to cart</a>
+                    <a href="#" class="fas fa-shopping-cart"></a>
+                </div>
+            </div>
+            <div class="content">
+                <h3>Bed</h3>
+                <div class="price"> $25 </div>
+            </div>
+        </div>
+
+        <div class="box">
+            <!-- <span class="discount">-9%</span> -->
+            <div class="image">
+                <img src="images/bed7.jpg" alt="">
+                <div class="icons">
+                    <a href="#" class="fas fa-heart"></a>
+                    <a href="#" class="cart-btn">add to cart</a>
+                    <a href="#" class="fas fa-shopping-cart"></a>
+                </div>
+            </div>
+            <div class="content">
+                <h3>Bed</h3>
+                <div class="price"> $35 </div>
+            </div>
+        </div>
+
+        <div class="box">
+            <!-- <span class="discount">-9%</span> -->
+            <div class="image">
+                <img src="images/bed8.webp" alt="">
+                <div class="icons">
+                    <a href="#" class="fas fa-heart"></a>
+                    <a href="#" class="cart-btn">add to cart</a>
+                    <a href="#" class="fas fa-shopping-cart"></a>
+                </div>
+            </div>
+            <div class="content">
+                <h3>Bed</h3>
+                <div class="price"> $50 </div>
+            </div>
+        </div>
+    </div>
+        
+     <!-- Mirror Category -->
+    <h2 class="category-heading">꧁ Mirror ꧂</h2>
+    <div class="box-container">
+                <div class="box">
+            <!-- <span class="discount">-9%</span> -->
+            <div class="image">
+                <img src="images/mirror1.jpg" alt="">
+                <div class="icons">
+                    <a href="#" class="fas fa-heart"></a>
+                    <a href="#" class="cart-btn">add to cart</a>
+                    <a href="#" class="fas fa-shopping-cart"></a>
+                </div>
+            </div>
+            <div class="content">
+                <h3>Mirror</h3>
+                <div class="price"> $15 </div>
+            </div>
+        </div>
+
+        <div class="box">
+            <!-- <span class="discount">-9%</span> -->
+            <div class="image">
+                <img src="images/mirror2.jpg" alt="">
+                <div class="icons">
+                    <a href="#" class="fas fa-heart"></a>
+                    <a href="#" class="cart-btn">add to cart</a>
+                    <a href="#" class="fas fa-shopping-cart"></a>
+                </div>
+            </div>
+            <div class="content">
+                <h3>Mirror</h3>
+                <div class="price"> $17 </div>
+            </div>
+        </div>
+
+        <div class="box">
+            <!-- <span class="discount">-9%</span> -->
+            <div class="image">
+                <img src="images/mirror3.webp" alt="">
+                <div class="icons">
+                    <a href="#" class="fas fa-heart"></a>
+                    <a href="#" class="cart-btn">add to cart</a>
+                    <a href="#" class="fas fa-shopping-cart"></a>
+                </div>
+            </div>
+            <div class="content">
+                <h3>Mirror</h3>
+                <div class="price"> $20 </div>
+            </div>
+        </div>
+
+        <div class="box">
+            <!-- <span class="discount">-9%</span> -->
+            <div class="image">
+                <img src="images/mirror4.jpg" alt="">
+                <div class="icons">
+                    <a href="#" class="fas fa-heart"></a>
+                    <a href="#" class="cart-btn">add to cart</a>
+                    <a href="#" class="fas fa-shopping-cart"></a>
+                </div>
+            </div>
+            <div class="content">
+                <h3>Mirror</h3>
+                <div class="price"> $25 </div>
+            </div>
+        </div>
+
+        <div class="box">
+            <!-- <span class="discount">-9%</span> -->
+            <div class="image">
+                <img src="images/mirror5.webp" alt="">
+                <div class="icons">
+                    <a href="#" class="fas fa-heart"></a>
+                    <a href="#" class="cart-btn">add to cart</a>
+                    <a href="#" class="fas fa-shopping-cart"></a>
+                </div>
+            </div>
+            <div class="content">
+                <h3>Mirror</h3>
+                <div class="price"> $22 </div>
+            </div>
+        </div>
+
+        <div class="box">
+            <!-- <span class="discount">-9%</span> -->
+            <div class="image">
+                <img src="images/mirror6.jpg" alt="">
+                <div class="icons">
+                    <a href="#" class="fas fa-heart"></a>
+                    <a href="#" class="cart-btn">add to cart</a>
+                    <a href="#" class="fas fa-shopping-cart"></a>
+                </div>
+            </div>
+            <div class="content">
+                <h3>Mirror</h3>
+                <div class="price"> $22 </div>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!--  products section ends  -->  
+
+<!--  review section starts  --> 
+
+<!-- <section class="review" id="review">
+
+<h1 class="heading"> customer's <span>review</span> </h1>
+<div class="box-container">
+    <div class="box">
+        <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+        </div>
+        <p>Absolutely stunning bouquets! The flowers were fresh and lasted for weeks. The staff was so helpful in helping me pick the perfect arrangement for my mom’s birthday.</p>
+        <div class="user">
+            <img src="images/peypey dy.png" alt="">
+            <div class="user-info">
+                <h3>Peypey Dy</h3>
+                <span>happy customer</span>
+            </div>
+        </div>
+        <span class="fas fa-quote-right"></span>
+    </div>
+
+    <div class="box">
+        <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+        </div>
+        <p>Fast delivery and beautiful presentation. I loved how personalized my order was. Highly recommend this shop for anyone wanting quality flowers and great service.</p>
+        <div class="user">
+            <img src="images/Wang Hedi.webp" alt="">
+            <div class="user-info">
+                <h3>Wang Hedi</h3>
+                <span>happy customer</span>
+            </div>
+        </div>
+        <span class="fas fa-quote-right"></span>
+    </div>
+
+    <div class="box">
+        <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+        </div>
+        <p>I’ve ordered several times now, and every time I’m impressed by their creativity and attention to detail. The flowers always brighten up my home!</p>
+        <div class="user">
+            <img src="images/sok pisey.webp" alt="">
+            <div class="user-info">
+                <h3>Sok Pisey</h3>
+                <span>happy customer</span>
+            </div>
+        </div>
+        <span class="fas fa-quote-right"></span>
+    </div>
+
+    <div class="box">
+        <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+        </div>
+        <p>I’ve ordered several times now, and every time I’m impressed by their creativity and attention to detail. The flowers always brighten up my home!</p>
+        <div class="user">
+            <img src="images/Zhang Linghe.webp" alt="">
+            <div class="user-info">
+                <h3>Zhang Linghe</h3>
+                <span>happy customer</span>
+            </div>
+        </div>
+        <span class="fas fa-quote-right"></span>
+    </div>
+
+    <div class="box">
+        <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+        </div>
+        <p>I’ve ordered several times now, and every time I’m impressed by their creativity and attention to detail. The flowers always brighten up my home!</p>
+        <div class="user">
+            <img src="images/Zhang lurang.jpg" alt="">
+            <div class="user-info">
+                <h3>Zhang Lurang</h3>
+                <span>happy customer</span>
+            </div>
+        </div>
+        <span class="fas fa-quote-right"></span>
+    </div>
+
+    <div class="box">
+        <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+        </div>
+        <p>I’ve ordered several times now, and every time I’m impressed by their creativity and attention to detail. The flowers always brighten up my home!</p>
+        <div class="user">
+            <img src="images/jennie.jpg" alt="">
+            <div class="user-info">
+                <h3>Jennie Ruby</h3>
+                <span>happy customer</span>
+            </div>
+        </div>
+        <span class="fas fa-quote-right"></span>
+    </div>
+
+    <div class="box">
+        <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+        </div>
+        <p>I’ve ordered several times now, and every time I’m impressed by their creativity and attention to detail. The flowers always brighten up my home!</p>
+        <div class="user">
+            <img src="images/zaizai.jpeg" alt="">
+            <div class="user-info">
+                <h3>Su Zaizai</h3>
+                <span>happy customer</span>
+            </div>
+        </div>
+        <span class="fas fa-quote-right"></span>
+    </div>
+
+</div>
+
+</section> -->
+
+<h2 class="review-title">Reviews</h2>
+
+<section class="review-slider" id="review">
+
+  
+  <div class="slider-container">
+    <div class="prev">&#8592;</div>
+
+    <div class="review-card active">
+      <img src="images/peypey dy.png" alt="Olivia Wilson" class="avatar" />
+      <h3>Peypey Dy</h3>
+      <div class="stars">
+        ★ ★ ★ ★ ☆
+      </div>
+      <p>“Beautiful and sturdy pieces! The shop had a wide selection, and customer service was professional and very responsive to questions.”</p>
+    </div>
+
+    <div class="review-card">
+      <img src="images/zaizai.jpeg" alt="Shawn Garcia" class="avatar" />
+      <h3>Su Zaizai</h3>
+      <div class="stars">
+        ★ ★ ★ ★ ★
+      </div>
+      <p>“The furniture quality exceeded expectations. Delivery was on time, and the staff were friendly and helpful throughout the process.”</p>
+    </div>
+
+    <div class="review-card">
+      <img src="images/sok pisey.webp" alt="Pedro Fernandes" class="avatar" />
+      <h3>Sok Pisey</h3>
+      <div class="stars">
+        ★ ★ ★ ★ ☆
+      </div>
+      <p>“I love my new furniture set! It’s stylish, comfortable, and fits perfectly. Great value for the price I paid.”</p>
+    </div>
+
+    <div class="review-card">
+      <img src="images/Zhang Linghe.webp" alt="Pedro Fernandes" class="avatar" />
+      <h3>Zhang Linghe</h3>
+      <div class="stars">
+        ★ ★ ★ ★ ★
+      </div>
+      <p>“Fast delivery, excellent packaging, and high-quality items. The store has modern designs and a very pleasant shopping experience overall.”</p>
+    </div>
+
+    <div class="review-card">
+      <img src="images/Zhang lurang.jpg" alt="Pedro Fernandes" class="avatar" />
+      <h3>Zhang Lurang</h3>
+      <div class="stars">
+        ★ ★ ★ ★ ☆
+      </div>
+      <p>“Very satisfied with my purchase. The team assisted me in choosing the right items, and everything arrived in great condition.”</p>
+    </div>
+
+    <div class="review-card">
+      <img src="images/jennie.jpg" alt="Pedro Fernandes" class="avatar" />
+      <h3>Jennie Ruby</h3>
+      <div class="stars">
+        ★ ★ ★ ☆ ☆
+      </div>
+      <p>“Great shopping experience! The furniture looks amazing in my home. Excellent craftsmanship, fair pricing, and helpful staff made everything easy.”</p>
+    </div>
+
+    <!-- More cards... -->
+    
+    <div class="next">&#8594;</div>
+  </div>
+    <div class="submit-review-box">
+        <h3>ꫂ❁ Leave Your Review</h3>
+        
+        <div class="star-input">
+            <span class="star" data-value="1">&#9733;</span>
+            <span class="star" data-value="2">&#9733;</span>
+            <span class="star" data-value="3">&#9733;</span>
+            <span class="star" data-value="4">&#9733;</span>
+            <span class="star" data-value="5">&#9733;</span>
+        </div>
+
+        <textarea placeholder="Write your comment here ⋆. 𐙚 ˚..."></textarea>
+        <button class="submit-review">Submit Review</button>
+    </div>
+
+  <script>
+    const stars = document.querySelectorAll('.star-input .star');
+    let selectedRating = 0;
+
+    stars.forEach(star => {
+        star.addEventListener('click', () => {
+        selectedRating = parseInt(star.getAttribute('data-value'));
+        updateStarSelection(selectedRating);
+        });
+    });
+
+    function updateStarSelection(rating) {
+        stars.forEach(star => {
+        const starValue = parseInt(star.getAttribute('data-value'));
+        star.classList.toggle('selected', starValue <= rating);
+        });
+    }
+
+    document.querySelector('.submit-review').addEventListener('click', () => {
+        const comment = document.querySelector('.submit-review-box textarea').value;
+        if (selectedRating === 0 || comment.trim() === "") {
+        alert("Please select a star rating and write a comment.");
+        } else {
+        alert(`Thank you for your ${selectedRating}-star review!\n\n"${comment}"`);
+        // Reset form
+        selectedRating = 0;
+        updateStarSelection(0);
+        document.querySelector('.submit-review-box textarea').value = "";
+        }
+    });
+</script>
+
+
+</section>
+
+
+
+
+
+
+<!--  review section ends  --> 
+
+<!--  contact section starts  --> 
+
+<!-- <section class="contact" id="contact">
+
+    <h1 class="heading"> <span> contact </span> us </h1>
+
+    <div class="row">
+
+        <form action="">
+            <input type="text" placeholder="name" class="box">
+            <input type="email" placeholder="email" class="box">
+            <input type="number" placeholder="number" class="box">
+            <textarea name="" class="box" placeholder="message" id="" cols="30" rows="10"></textarea>
+            <input type="submit" value="send message" class="btn">
+        </form>
+
+        <div class="image">
+            <img src="images/shop1.jpg" alt="">
+        </div>
+
+
+
+
+    </div>
+
+</section> -->
+
+
+
+
+<!-- <section class="contact-card-section" id="contact">
+  <div class="contact-card">
+    <div class="contact-header">
+      <div class="logo">⋆.˚🪻༘⋆</div>
+      <h3>FurniShine𝜗ৎ</h3>
+      <h1>Contact Us</h1>
+    </div>
+
+    <div class="contact-details">
+      <p><i class="fas fa-phone"></i> +885-96-710-1086</p>
+      <p><i class="fas fa-globe"></i> www.furnishine.com</p>
+      <p><i class="fas fa-envelope"></i> maradymeas41@gmail.com</p>
+      <p><i class="fas fa-map-marker-alt"></i>Phnom Penh, Cambodia</p>
+    </div>
+
+    <div class="image-box">
+            <img src="images/shop1.jpg" alt="Shop">
+    </div>
+  </div>
+
+  <p class="contact-footer">CONNECT WITH US!</p>
+</section>
+
+<!-- Font Awesome for icons -->
+<!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"> --> -->
+
+
+
+<section class="contact-wrapper" id="contact">
+  <div class="contact-container">
+    <!-- Left: Contact Card -->
+    <div class="contact-card">
+      <div class="contact-header">
+        <div class="logo">⋆.˚🪻༘⋆</div>
+        <h3>FurniShine𝜗ৎ</h3>
+        <h1>Contact Us</h1>
+      </div>
+      <div class="contact-details">
+        <p><i class="fas fa-phone"></i> +855-96-710-1086</p>
+        <p><i class="fas fa-globe"></i> www.furnishine.com</p>
+        <p><i class="fas fa-envelope"></i> maradymeas41@gmail.com</p>
+        <p><i class="fas fa-map-marker-alt"></i> Phnom Penh, Cambodia</p>
+      </div>
+    </div>
+
+    <!-- Right: Image -->
+    <div class="contact-image">
+      <img src="images/shop1.jpg" alt="Shop">
+    </div>
+  </div>
+
+  <p class="contact-footer">CONNECT WITH US!</p>
+</section>
+
+<!-- Font Awesome for icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+
+
+
+<!--  contact section ends  --> 
+
+<!--  footer section starts  --> 
+
+<section class="footer">
+
+    <div class="box-container">
+
+        <div class="box">
+            <h3>quick links</h3>
+            <a href="#">home</a>
+            <a href="#">about</a>
+            <a href="#">products</a>
+            <a href="#">review</a>
+            <a href="#">contact</a>
+        </div>
+
+        <div class="box">
+            <h3>extra links</h3>
+            <a href="#">my account</a>
+            <a href="#">my order</a>
+            <a href="#">my favorite</a>
+        </div>
+
+        <div class="box">
+            <h3>locations</h3>
+            <a href="#">cambodia</a>
+            <a href="#">japan</a>
+            <a href="#">singapore</a>
+            <a href="#">france</a>
+        </div>
+
+        <div class="box">
+            <h3>contact info</h3>
+            <a href="#">+885-96-123-456</a>
+            <a href="#">example@gmail.com</a>
+            <a href="#">phnom penh, cambodia - 168168</a>
+            <img src="images/credit card.png" alt="">
+        </div>
+
+    </div>
+
+    <div class="credit"> created by <span> ms. marady meas </span> | all right reserved </div>
+
+</section>
+
+<!--  footer section ends  --> 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="slider.js"></script>
+
+</body>
+</html>
